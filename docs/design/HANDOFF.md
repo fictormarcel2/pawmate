@@ -2,6 +2,8 @@
 
 [Open the numbered reference board](https://www.figma.com/design/1EwIjSPxr5i5lFnUOpNP7k/PawMate?node-id=8014-2) · 18 screens in board order.
 
+Exported screens: [board.png](board.png) (all 18) and [screens/](screens/) (one PNG per screen, 786×1704 = 393×852 @2x).
+
 Route and widget names below are **Flutter implementation suggestions**, not existing routes. The prototype uses sample text/photo choices and simulated request, cancellation and notification state. This checklist separates demonstrated behaviour from production work.
 
 ## Shared implementation checklist
