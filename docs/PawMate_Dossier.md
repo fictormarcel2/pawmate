@@ -151,3 +151,16 @@ Each member tests their own feature, reviews one teammate's changes and explains
 | 9:00–10:00 | Garrie | Discuss limitations, next tests and close with “A walk someone was already taking became something two people could look forward to.” |
 
 **Submission checklist.** Confirm current dates with the course. The supplied PDF lists mandatory attendance on 16 December 2025, 12 January 2026 and 20 January 2026, all past as of 15 December 2026. Bring sketches and description to concept review. Put source and documentation in the assigned FH Aachen Git repository, upload the dossier to ILIAS, demonstrate on a device or simulator and deliver the presentation. Include actual test evidence, final design changes and individual contributions before submission.
+
+## Post-Concept Feedback Iteration: Events, PawMap, Community Babysitting & Optimism Enhancements
+
+Following concept review, we received feedback asking to move beyond basic 1-on-1 walk invitations by adding **Community Dog Events**, **Interactive Maps**, **Dog Babysitting**, and higher-value student features. We integrated all three pillars into the exchangeable `PawMateRepository` design documented in [EXPANSION_PLAN.md](EXPANSION_PLAN.md):
+
+1. **Community Dog Events (`DogEvent`):** Owners and community members can host multi-attendee gatherings (pack walks, puppy socials, exam-break campus de-stress circles, park picnics) with explicit capacity limits and an option welcoming students without dogs.
+2. **Interactive Aachen PawMap (`AachenMapScreen` & `MiniMapPreview`):** An interactive zoomable map of Aachen's parks (Westpark, Lousberg, Kurpark, Frankenberger Park, Elisengarten, Hangeweiher, RWTH/FH Campus) showing campus walking times, dashed park loop trails, and toggleable pins for Walks, Events, Babysitting, and Dog-Friendly Spots (off-leash meadows, water stations, dog cafés). Hosts can also pick meeting points visually on the map.
+3. **Community Dog Babysitting (`BabysitListing` / "PawSit"):** Owners can post short-term sitting needs with a structured **Paw Care & Safety Handover Checklist** (feeding instructions, leash rules, allergies/triggers, emergency contact). Students without dogs (such as Maya) can offer to sit via a **Trusted Student PawSitter Card**, receive confirmation in `My Walks`, tick care items, and share **Live Pawsitive Check-Ins** with the owner—keeping everything strictly non-commercial and safety-framed within the local demo store.
+4. **Student & Optimism Enhancements:**
+   - **Today in Aachen Forecast & 30-Min Study Break Quick Match** in `Discover`.
+   - **PawTrust Safety Badges**, **Conversation Icebreakers**, and **Meetup Coordination Mini-Chat** with quick-tap status chips.
+   - **PawDex — Dogs You've Met** collector strip and **Sunshine Moment Shuffle** in `Paw Memories`.
+
