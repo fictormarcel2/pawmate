@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:pawmate/app.dart';
 import 'package:pawmate/data/in_memory_pawmate_store.dart';
 import 'package:pawmate/models/models.dart';
+import 'package:pawmate/widgets/primitives.dart';
 
 void main() {
   for (final size in const [Size(393, 852), Size(800, 600)]) {
@@ -29,7 +30,10 @@ void main() {
       // Lea has a seeded pending request → My Walks badge shows 1.
       store.switchDemoIdentity(DemoIdentity.lea);
       await tester.pumpAndSettle();
-      expect(find.text('1'), findsOneWidget);
+      expect(
+        find.descendant(of: find.byType(PawMateBottomNavBar), matching: find.text('1')),
+        findsOneWidget,
+      );
 
       await tester.tap(find.text('Profile'));
       await tester.pumpAndSettle();

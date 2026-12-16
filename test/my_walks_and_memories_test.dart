@@ -72,7 +72,7 @@ void main() {
 
       // Now Maya has no upcoming activities → empty state with Discover walks CTA.
       await _scrollToAndTap(tester, find.text('Discover walks'));
-      expect(find.text('Walks near campus are coming soon.'), findsOneWidget);
+      expect(find.text("Who's up for a walk?"), findsOneWidget);
       expect(tester.takeException(), isNull);
     });
 

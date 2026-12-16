@@ -156,7 +156,13 @@ class _BabysitDetailsScreenState extends State<BabysitDetailsScreen> {
             DogSummary(dog: l.dogSnapshot),
             if (l.notes.isNotEmpty) ...[const SizedBox(height: 12), Text(l.notes)],
             const SizedBox(height: 12),
-            MiniMapPreview(spotId: l.spotId),
+            MiniMapPreview(
+              spotId: l.spotId,
+              onTap: () {
+                Navigator.of(context).popUntil((r) => r.isFirst);
+                context.router.switchTab(PawMateTabs.map);
+              },
+            ),
             const SizedBox(height: 8),
             ProfileLink(userId: l.ownerId, subtitle: 'Owner · ${spotById(l.spotId).name}'),
             if (owner != null && owner.trustBadges.isNotEmpty) PawTrustBadgeRow(badges: owner.trustBadges),

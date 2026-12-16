@@ -156,7 +156,13 @@ class EventDetailsScreen extends StatelessWidget {
             ],
             if (e.description.isNotEmpty) ...[const SizedBox(height: 12), Text(e.description)],
             const SizedBox(height: 16),
-            MiniMapPreview(spotId: e.spotId),
+            MiniMapPreview(
+              spotId: e.spotId,
+              onTap: () {
+                Navigator.of(context).popUntil((r) => r.isFirst);
+                context.router.switchTab(PawMateTabs.map);
+              },
+            ),
             const SizedBox(height: 12),
             ProfileLink(userId: e.hostId, subtitle: 'Host'),
             if (icebreakers.isNotEmpty) ...[

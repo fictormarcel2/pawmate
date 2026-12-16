@@ -21,7 +21,7 @@ class _WalkDetailsScreenState extends State<WalkDetailsScreen> {
     try {
       store.requestWalk(walk.id);
       if (!mounted) return;
-      Navigator.of(context).pop();
+      Navigator.of(context).popUntil((r) => r.isFirst);
       router.switchTab(PawMateTabs.myWalks);
     } on PawMateException catch (e) {
       if (!mounted) return;
@@ -174,7 +174,7 @@ class _WalkDetailsScreenState extends State<WalkDetailsScreen> {
                         MiniMapPreview(
                           spotId: walk.spotId,
                           onTap: () {
-                            Navigator.of(context).pop();
+                            Navigator.of(context).popUntil((r) => r.isFirst);
                             router.switchTab(PawMateTabs.map);
                           },
                         ),
@@ -300,7 +300,7 @@ class _WalkDetailsScreenState extends State<WalkDetailsScreen> {
           SecondaryButton(
             label: 'View in My Walks',
             onPressed: () {
-              Navigator.of(context).pop();
+              Navigator.of(context).popUntil((r) => r.isFirst);
               router.switchTab(PawMateTabs.myWalks);
             },
           ),
@@ -316,7 +316,7 @@ class _WalkDetailsScreenState extends State<WalkDetailsScreen> {
             label: 'Manage in My Walks',
             icon: Icons.calendar_today_outlined,
             onPressed: () {
-              Navigator.of(context).pop();
+              Navigator.of(context).popUntil((r) => r.isFirst);
               router.switchTab(PawMateTabs.myWalks);
             },
           ),
@@ -333,7 +333,7 @@ class _WalkDetailsScreenState extends State<WalkDetailsScreen> {
             label: 'View in My Walks',
             icon: Icons.arrow_forward,
             onPressed: () {
-              Navigator.of(context).pop();
+              Navigator.of(context).popUntil((r) => r.isFirst);
               router.switchTab(PawMateTabs.myWalks);
             },
           ),
@@ -349,7 +349,7 @@ class _WalkDetailsScreenState extends State<WalkDetailsScreen> {
             label: 'Find walks without a dog',
             icon: Icons.arrow_forward,
             onPressed: () {
-              Navigator.of(context).pop();
+              Navigator.of(context).popUntil((r) => r.isFirst);
               router.showDiscoverWith(DiscoverFilter.withoutDog);
             },
           ),
